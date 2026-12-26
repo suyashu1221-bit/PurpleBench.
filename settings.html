@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings | PurpleBench</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-icon">💜</span>
+            PurpleBench
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="discover.html">Discover</a>
+            <a href="matches.html">Matches</a>
+            <a href="groups.html">Groups</a>
+        </nav>
+    </nav>
+
+    <section class="settings-section">
+
+        <div class="section-heading">
+            <h1>Account Settings ⚙️</h1>
+            <p>Manage your PurpleBench account and privacy.</p>
+        </div>
+
+        <div class="settings-container">
+
+            <div class="settings-card">
+                <h2>👤 Edit Profile</h2>
+                <p>Update your personal information and interests.</p>
+                <a href="profile.html" class="settings-button">Edit Profile</a>
+            </div>
+
+            <div class="settings-card">
+                <h2>👁️ Profile Visibility</h2>
+                <p>Control whether other students can discover your profile.</p>
+                <button id="visibilityButton" class="settings-button">
+                    Hide My Profile
+                </button>
+            </div>
+
+            <div class="settings-card">
+                <h2>🚫 Block Users</h2>
+                <p>Manage users you have blocked.</p>
+                <button id="blockButton" class="settings-button">
+                    Manage Blocked Users
+                </button>
+                <p id="blockedUsers"></p>
+            </div>
+
+            <div class="settings-card">
+                <h2>💜 Community Guidelines</h2>
+                <p>Read the rules for keeping PurpleBench safe and friendly.</p>
+                <button id="guidelinesButton" class="settings-button">
+                    View Guidelines
+                </button>
+                <div id="guidelinesContent"></div>
+            </div>
+
+            <div class="settings-card">
+                <h2>🚪 Logout</h2>
+                <p>Sign out of your PurpleBench account.</p>
+                <button id="logoutButton" class="settings-button">
+                    Logout
+                </button>
+            </div>
+
+            <div class="settings-card danger-card">
+                <h2>⚠️ Delete Account</h2>
+                <p>Permanently delete your account and associated local data.</p>
+                <button id="deleteButton" class="settings-button">
+                    Delete My Account
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
